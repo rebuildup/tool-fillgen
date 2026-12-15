@@ -91,7 +91,7 @@ route 定義は不要である。素の Vite build の方が成果物が小さ�
 不採用（今回は）。Bun bundler は単一バイナリで速いが、React の JSX transform と
 `base` 相当の asset path 設定、および host 側の preview 検証（`vite preview` 相当）が
 Vite より扱いにくい。host 側の Tool pipeline は Vite build を前提にしている
-（host 側 `scripts/build-tools.mjs`）。
+（host 側 `script/build-tools.mjs`）。
 
 ### library export のままにして、host 側が bundler を持つ
 
